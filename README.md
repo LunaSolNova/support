@@ -2,7 +2,7 @@
 
 ## Support und Unterstützung
 
-Du hast eine Frage, brauchst Hilfe oder möchtest einen Fehler melden oder eine Verbesserung vorschlagen? [Erstelle ein Anliegen](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml) und wähle den passenden Bereich:
+Du hast eine Frage, brauchst Hilfe oder möchtest einen Fehler melden oder eine Verbesserung vorschlagen? [Erstelle ein Anliegen](https://github.com/LunaSolNova/support/issues/new?template=feedback.de.yml) und wähle den passenden Bereich:
 
 - [LunaSolNova Website](https://lunasolnova.dev/)
 - [Room for Alibis](https://lunasolnova.dev/room-for-alibis/)
@@ -13,7 +13,7 @@ Anliegen sind öffentlich. Bitte teile keine persönlichen Daten, privaten Notiz
 
 ## Support and assistance
 
-Have a question, need help, or want to report a bug or suggest an improvement? [Create a request](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml) and select the relevant area:
+Have a question, need help, or want to report a bug or suggest an improvement? [Create a request](https://github.com/LunaSolNova/support/issues/new?template=feedback.en.yml) and select the relevant area:
 
 - [LunaSolNova website](https://lunasolnova.dev/en/)
 - [Room for Alibis](https://lunasolnova.dev/en/room-for-alibis/)

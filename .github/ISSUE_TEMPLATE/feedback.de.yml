@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        [Use the English form](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml)
+        [Use the English form](https://github.com/LunaSolNova/support/issues/new?template=feedback.en.yml)
 
         **Titel:** Bitte oben einen kurzen, aussagekräftigen Titel eingeben.
 

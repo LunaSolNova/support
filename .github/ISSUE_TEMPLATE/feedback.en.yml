@@ -4,14 +4,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        [Zum deutschen Formular](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml)
+        [Zum deutschen Formular](https://github.com/LunaSolNova/support/issues/new?template=feedback.de.yml)
 
         **Title:** Please enter a short, descriptive title above.
 
-        Select the relevant area below: [LunaSolNova website](https://lunasolnova.dev/en/),
-        [Room for Alibis](https://lunasolnova.dev/en/room-for-alibis/),
-        [LoFi Notes](https://lunasolnova.dev/en/notes/), or
-        [Margin Leak Radar](https://lunasolnova.dev/en/margin-leak-radar/).
+        Select the relevant area below.
 
         **This request is public.** Please do not share personal data, private notes, sensitive
         screenshots, backups, store or order data, or login credentials. For private enquiries,
