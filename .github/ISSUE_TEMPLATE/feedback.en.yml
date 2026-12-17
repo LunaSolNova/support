@@ -1,40 +1,52 @@
-name: Bug report or suggestion
-description: Report a bug or suggest an improvement
+name: Support and assistance
+description: Ask a question, get help, or share feedback
 body:
-- type: markdown
-  attributes:
-    value: '[Zum deutschen Formular](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml)
+  - type: markdown
+    attributes:
+      value: |
+        [Zum deutschen Formular](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml)
 
+        **Title:** Please enter a short, descriptive title above.
 
-      This report is public. Please do not attach personal data, private notes, sensitive screenshots or backups.'
-- type: dropdown
-  id: area
-  attributes:
-    label: Area
-    options:
-    - Website lunasolnova.dev
-    - App Room for Alibis
-    - App LoFi Notes
-  validations:
-    required: true
-- type: dropdown
-  id: kind
-  attributes:
-    label: Type of feedback
-    options:
-    - Bug
-    - Suggestion
-  validations:
-    required: true
-- type: textarea
-  id: details
-  attributes:
-    label: Description
-    description: For bugs, describe the steps and the expected and actual results.
-  validations:
-    required: true
-- type: input
-  id: environment
-  attributes:
-    label: Environment
-    description: Browser or app version, device and operating system.
+        Select the relevant area below: [LunaSolNova website](https://lunasolnova.dev/en/),
+        [Room for Alibis](https://lunasolnova.dev/en/room-for-alibis/),
+        [LoFi Notes](https://lunasolnova.dev/en/notes/), or
+        [Margin Leak Radar](https://lunasolnova.dev/en/margin-leak-radar/).
+
+        **This request is public.** Please do not share personal data, private notes, sensitive
+        screenshots, backups, store or order data, or login credentials. For private enquiries,
+        use the [contact details in the legal notice](https://lunasolnova.dev/en/legal/#contact).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Website lunasolnova.dev
+        - App Room for Alibis
+        - App LoFi Notes
+        - App Margin Leak Radar
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of request
+      options:
+        - Question or help
+        - Bug
+        - Improvement suggestion
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: How can we help?
+      description: Describe your request. For bugs, the steps and the expected and actual results are helpful.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: If relevant, browser or app version, device and operating system.

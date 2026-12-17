@@ -1,44 +1,52 @@
-name: Fehler oder Vorschlag
-description: Einen Fehler melden oder eine Verbesserung vorschlagen
+name: Support und Unterstützung
+description: Eine Frage stellen, Hilfe erhalten oder Feedback geben
 body:
-- type: markdown
-  attributes:
-    value: '[Use the English form](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml)
+  - type: markdown
+    attributes:
+      value: |
+        [Use the English form](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml)
 
+        **Titel:** Bitte oben einen kurzen, aussagekräftigen Titel eingeben.
 
-      **Titel:** Bitte oben einen kurzen, aussagekräftigen Titel eingeben.
+        Wähle unten den passenden Bereich: [LunaSolNova Website](https://lunasolnova.dev/),
+        [Room for Alibis](https://lunasolnova.dev/room-for-alibis/),
+        [LoFi Notes](https://lunasolnova.dev/notes/) oder
+        [Margin Leak Radar](https://lunasolnova.dev/margin-leak-radar/).
 
-
-      Diese Meldung ist öffentlich. Bitte keine persönlichen Daten, privaten Notizen, vertraulichen Screenshots
-      oder Sicherungen anhängen.'
-- type: dropdown
-  id: area
-  attributes:
-    label: Bereich
-    options:
-    - Website lunasolnova.dev
-    - App Room for Alibis
-    - App LoFi Notes
-  validations:
-    required: true
-- type: dropdown
-  id: kind
-  attributes:
-    label: Art der Meldung
-    options:
-    - Fehler
-    - Vorschlag
-  validations:
-    required: true
-- type: textarea
-  id: details
-  attributes:
-    label: Beschreibung
-    description: Bei Fehlern bitte die Schritte sowie das erwartete und tatsächliche Verhalten beschreiben.
-  validations:
-    required: true
-- type: input
-  id: environment
-  attributes:
-    label: Umgebung
-    description: Browser oder App-Version, Gerät und Betriebssystem.
+        **Dieses Anliegen ist öffentlich.** Bitte teile keine persönlichen Daten, privaten Notizen,
+        vertraulichen Screenshots, Sicherungen, Shop- oder Bestelldaten und keine Zugangsdaten.
+        Für vertrauliche Anliegen nutze die [Kontaktangaben im Impressum](https://lunasolnova.dev/legal/#contact).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bereich
+      options:
+        - Website lunasolnova.dev
+        - App Room for Alibis
+        - App LoFi Notes
+        - App Margin Leak Radar
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Art des Anliegens
+      options:
+        - Frage oder Hilfe
+        - Fehler
+        - Verbesserungsvorschlag
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Wobei können wir helfen?
+      description: Beschreibe dein Anliegen. Bei Fehlern helfen die Schritte sowie das erwartete und tatsächliche Verhalten.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Umgebung
+      description: Falls relevant, Browser oder App-Version, Gerät und Betriebssystem.

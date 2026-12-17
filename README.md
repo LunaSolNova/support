@@ -1,21 +1,23 @@
-[Read in English](#report-a-bug-or-suggest-an-improvement)
+[Read in English](#support-and-assistance)
 
-## Fehler melden oder Verbesserung vorschlagen
+## Support und Unterstützung
 
-[Feedback melden](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml) und im Formular den passenden Bereich auswählen:
+Du hast eine Frage, brauchst Hilfe oder möchtest einen Fehler melden oder eine Verbesserung vorschlagen? [Erstelle ein Anliegen](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml) und wähle den passenden Bereich:
 
-- Website lunasolnova.dev
-- App Room for Alibis
-- App LoFi Notes
+- [LunaSolNova Website](https://lunasolnova.dev/)
+- [Room for Alibis](https://lunasolnova.dev/room-for-alibis/)
+- [LoFi Notes](https://lunasolnova.dev/notes/)
+- [Margin Leak Radar](https://lunasolnova.dev/margin-leak-radar/)
 
-Meldungen sind öffentlich. Bitte keine persönlichen Daten, privaten Notizen, vertraulichen Screenshots oder Sicherungen anhängen. Für vertrauliche Anliegen stehen die [Kontaktangaben im Impressum](https://lunasolnova.dev/legal/#contact).
+Anliegen sind öffentlich. Bitte teile keine persönlichen Daten, privaten Notizen, vertraulichen Screenshots, Sicherungen, Shop- oder Bestelldaten und keine Zugangsdaten. Für vertrauliche Anliegen nutze die [Kontaktangaben im Impressum](https://lunasolnova.dev/legal/#contact).
 
-## Report a bug or suggest an improvement
+## Support and assistance
 
-[Submit feedback](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml) and select the relevant area in the form:
+Have a question, need help, or want to report a bug or suggest an improvement? [Create a request](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml) and select the relevant area:
 
-- Website lunasolnova.dev
-- App Room for Alibis
-- App LoFi Notes
+- [LunaSolNova website](https://lunasolnova.dev/en/)
+- [Room for Alibis](https://lunasolnova.dev/en/room-for-alibis/)
+- [LoFi Notes](https://lunasolnova.dev/en/notes/)
+- [Margin Leak Radar](https://lunasolnova.dev/en/margin-leak-radar/)
 
-Reports are public. Please do not attach personal data, private notes, sensitive screenshots or backups. For private enquiries, use the [contact details in the legal notice](https://lunasolnova.dev/en/legal/#contact).
+Requests are public. Please do not share personal data, private notes, sensitive screenshots, backups, store or order data, or login credentials. For private enquiries, use the [contact details in the legal notice](https://lunasolnova.dev/en/legal/#contact).
